@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AquaTrack Sinú</title>
+    <link rel="stylesheet" href="/css/module.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🐟 AquaTrack Sinú</h1>
+        <p>Control piscícola para zonas rurales de Montería - Córdoba</p>
+    </header>
+
+    <main>
+
+        <!-- MÓDULO 1: REGISTRO DE SIEMBRA -->
+        <section id="mod-siembra">
+            <h2>📅 Registrar siembra</h2>
+
+            <label for="especie">Especie</label>
+            <select id="especie">
+                <option value="">Elige la especie</option>
+                <option>Mojarra Roja</option>
+                <option>Bocachico</option>
+                <option>Dorado</option>
+            </select>
+
+            <label for="peces">Cantidad de alevinos</label>
+            <input type="number" id="peces" placeholder="Ej: 500">
+
+            <label for="fecha">Fecha de siembra</label>
+            <input type="date" id="fecha">
+
+            <label for="estanque">Estanque</label>
+            <select id="estanque">
+                <option value="">Selecciona un estanque</option>
+                <option>Estanque El Sinú</option>
+                <option>Estanque La Mojarra</option>
+                <option>Estanque La Palma</option>
+                <option>Estanque El Rastrojo</option>
+                <option>Estanque La Ceiba</option>
+                <option>Estanque El Manglar</option>
+                <option>Estanque El Samán</option>
+                <option>Estanque La Laguna 1</option>
+                <option>Estanque La Laguna 2</option>
+                <option>Estanque El Bambú</option>
+            </select>
+
+            <button id="btnSiembra">Guardar siembra</button>
+        </section>
+
+
+        <!-- MÓDULO 2: EVENTOS DIARIOS -->
+        <section id="mod-eventos">
+            <h2>⚠️ Registrar evento diario</h2>
+
+            <label for="mortalidad">Mortalidad del día</label>
+            <input type="number" id="mortalidad" placeholder="Ej: 3">
+
+            <label for="alimento">Alimento suministrado (g)</label>
+            <input type="number" id="alimento" placeholder="Ej: 1200">
+
+            <label for="obs">Observaciones</label>
+            <textarea id="obs" placeholder="Anota cualquier detalle importante"></textarea>
+
+            <button id="btnEvento">Guardar evento</button>
+        </section>
+
+
+        <!-- MÓDULO 3: RESULTADOS -->
+        <section id="mod-resultados">
+            <h2>📊 Resultados</h2>
+
+            <div id="resultadoTexto">
+                Aún no hay datos registrados.
+            </div>
+        </section>
+
+
+        <!-- MÓDULO 4: HISTORIAL -->
+        <section id="mod-historial">
+            <h2>📚 Historial de eventos</h2>
+
+            <div id="listaHistorial">
+                No hay eventos registrados todavía.
+            </div>
+        </section>
+
+
+        <!-- MÓDULO 4: GRÁFICA ÚNICA -->
+        <section id="mod-grafica">
+            <h2>📈 Progreso del ciclo</h2>
+
+            <canvas id="grafica"></canvas>
+        </section>
+
+        <!-- IMPORTAR CHART.JS Y SCRIPT -->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="/js/module.js"></script>
+
+    </main>
+
+    <footer>
+        <p>🐠 Proyecto Hackathon Talento Tech - Montería</p>
+    </footer>
+</body>
+
+</html>

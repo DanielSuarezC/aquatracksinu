@@ -1,0 +1,137 @@
+/* ======== ESTILO GENERAL ======== */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4fdfc;
+    margin: 0;
+    padding: 20px;
+    color: #033d3d;
+    animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1,
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #045b5b;
+}
+
+p {
+    text-align: center;
+    color: #066060;
+}
+
+
+/* ======== CONTENEDORES / SECCIONES ======== */
+
+section {
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 450px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-4px);
+}
+
+
+/* ======== CAMPOS DEL FORMULARIO ======== */
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    color: #034b4b;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #c4e7e3;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+    background: #f9ffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #00a082;
+    box-shadow: 0 0 6px rgba(0, 160, 130, 0.3);
+}
+
+
+/* ======== BOTONES ======== */
+
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background: #00a082;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    background: #008f74;
+    transform: scale(1.02);
+}
+
+
+/* ======== RESULTADOS ======== */
+
+#resultadoTexto {
+    font-size: 18px;
+    background: #e9fffa;
+    padding: 15px;
+    border-left: 4px solid #00a082;
+    border-radius: 10px;
+    margin-top: 10px;
+    text-align: left;
+    animation: fadeIn 0.5s ease;
+}
+
+
+/* ======== FOOTER ======== */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #066060;
+}
+
+#mod-historial {
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.evento-item {
+    background: #f2f2f2;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
